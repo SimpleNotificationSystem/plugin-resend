@@ -1,0 +1,48 @@
+{
+    "name": "@simplens/resend",
+    "version": "1.0.0",
+    "description": "Send notifications via Resend",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js",
+            "default": "./dist/index.js"
+        }
+    },
+    "type": "module",
+    "scripts": {
+        "build": "tsc",
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "test:send": "npx tsx scripts/test-send.ts",
+        "prepublishOnly": "npm run build"
+    },
+    "keywords": [
+        "simplens",
+        "plugin",
+        "email",
+        "notification"
+    ],
+    "author": "Adhish Krishna S <adhishthesak@gmail.com>",
+    "license": "MIT",
+    "dependencies": {
+        "@simplens/sdk": "^1.0.3",
+        "resend": "^6.7.0"
+    },
+    "devDependencies": {
+        "@types/node": "^22.0.0",
+        "dotenv": "^17.2.3",
+        "typescript": "^5.0.0",
+        "vitest": "^2.0.0"
+    },
+    "files": [
+        "dist",
+        "README.md"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/SimpleNotificationSystem/plugin-resend"
+    }
+}
